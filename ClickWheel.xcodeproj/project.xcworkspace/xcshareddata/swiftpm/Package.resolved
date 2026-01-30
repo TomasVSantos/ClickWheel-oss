@@ -1,0 +1,15 @@
+{
+  "originHash" : "96fda38e710e98b55b81259e7a229f035330d6d84c525c954930da41c604f05d",
+  "pins" : [
+    {
+      "identity" : "marqueelabel",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/cbpowell/MarqueeLabel",
+      "state" : {
+        "revision" : "c6b4da400c00dfd5db7a4f6e4915ca531d95fc49",
+        "version" : "4.5.3"
+      }
+    }
+  ],
+  "version" : 3
+}
